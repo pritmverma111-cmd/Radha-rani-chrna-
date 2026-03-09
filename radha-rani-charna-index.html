@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Radha Rani Charna</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#fff3e6;
+text-align:center;
+}
+
+header{
+background:#ff9933;
+color:white;
+padding:20px;
+font-size:32px;
+}
+
+.container{
+padding:30px;
+}
+
+img{
+width:320px;
+border-radius:12px;
+}
+
+button{
+padding:15px 35px;
+font-size:18px;
+background:#e60023;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#b3001b;
+}
+
+.login{
+margin-top:40px;
+}
+
+input{
+padding:10px;
+margin:5px;
+}
+
+</style>
+
+<script>
+
+function login(){
+
+var u=document.getElementById("user").value;
+var p=document.getElementById("pass").value;
+
+if(u=="Pritm@123" && p=="pritm@123"){
+alert("Admin Login Success");
+window.location="#admin";
+}
+
+else{
+alert("Wrong Username or Password");
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+Radha Rani Charna
+</header>
+
+<div class="container">
+
+<h2>Radha Rani & Krishna Seva Donation</h2>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Radha_Krishna.jpg">
+
+<p>
+Aap ₹10 ya usse zyada Radha Rani seva ke liye donate kar sakte hain.
+</p>
+
+<br>
+
+<a href="https://rzp.io/l/srinityanandseva">
+<button>Donate Now</button>
+</a>
+
+</div>
+
+<div class="login">
+
+<h3>Admin Login</h3>
+
+<input id="user" placeholder="Username"><br>
+<input id="pass" type="password" placeholder="Password"><br>
+
+<button onclick="login()">Login</button>
+
+</div>
+
+</body>
+</html>
